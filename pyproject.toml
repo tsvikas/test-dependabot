@@ -6,8 +6,8 @@ authors = [
     {name = "Test User", email = "test@example.com"}
 ]
 dependencies = [
-    "flask==0.12.4",  # Known vulnerability: CVE-2018-1000656
-    "requests==2.20.0",  # Outdated but secure version for testing
+    "flask==2.2.5",  # Known vulnerability: CVE-2018-1000656
+    "requests==2.32.4",  # Outdated but secure version for testing
     "click==7.0",  # Outdated but secure
 ]
 readme = "README.md"
