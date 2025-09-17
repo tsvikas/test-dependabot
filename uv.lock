@@ -360,7 +360,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "click", specifier = "==7.0" },
-    { name = "flask", specifier = "==0.12.4" },
+    { name = "flask", specifier = ">=0.4" },
     { name = "requests", specifier = "==2.20.0" },
 ]
 
